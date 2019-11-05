@@ -1,0 +1,2 @@
+# WHAT WE HAVE DONE
+During the second meeting we have done all the git configuration including some ideas of our project and how we have established the project structure using Unified Development Process. As well as we have included some aspects and design characteristics in the [web page](https://sites.google.com/s/1CEGOpiSOftgChSy-HED-QZgtPqLo80xV/p/1RMU48-U5tRCI-6VxtlX1NGto7wQJjYmf/edit). All the information about the meeting is in this [link](https://docs.google.com/document/d/1I_N-vP_fHo7t8YovozQJOEXMo6vFzFDDPUirW5K72Ro/edit).
