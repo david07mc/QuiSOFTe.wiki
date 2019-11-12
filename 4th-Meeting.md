@@ -1,2 +1,0 @@
-# WHAT WE HAVE DONE
-In this day we have implemented our Standarization in order to obtain the best practices in our porjects. All this standards are not fullfil because we have to implement some aspects about the testing and maintenance. If we have forbiden any aspect we must include it. We have also indicated some characteristics about the Requirement Analysis in order to obtain complete our Use Case Diagram. The link of the meeting can be seen in this [link](https://docs.google.com/document/d/1r9OkzYX3zuqSm9603kFtYiYJeMGorTqKnjEM1O98fLw/edit#heading=h.lntg56ljm653).
