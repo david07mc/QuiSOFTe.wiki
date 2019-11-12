@@ -1,5 +1,0 @@
-# WHAT WE HAVE DONE
-After the last week, some things in which we have some doubts, now we are more clear. For example, we know that the wiki is very important, so we complete it in this day. We know that we have some freedom in the election of our design of our project.
-We organize some things too. We put all our files of the company in the drive of the company and we organize them in folders. The information of the company and its structure was updated in the web.
-Also we finish the use cases diagram in which we finally discard the idea of have an actor named warehouse manager. We thought that it is no necessary, and it is a functionality that the client don't need. (The use cases made by him it can be done automatically by the system). We begin the planification of the methodology and the iterations to but we haven't finish yet. We add all the meetings to google groups.
-All of this things are collected in the [meeeting](https://drive.google.com/open?id=1zc9kR7V2yaMWhiIg2DWvuZ_ZPwg9w4vqxpjAevUK9Ak) minutes in the company Drive. 
