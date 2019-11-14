@@ -26,3 +26,6 @@ Today, we have been finishing the test and implementation, in which Sergio has d
 We are waiting for a meeting with the teacher, in order to solve the doubts about Maven and Git implementation, which means that we need to ask some questions what we have to do upload in git, and in which branch we have to upload the modules.
 We are going to ask about the versions of the modules with respecting the parent module and the synchronization with git.
 At the end we have done a modification in the [UDP planning](https://docs.google.com/spreadsheets/d/1qnfQaaa1jivH6K9lBEt1FfbM_52rAurAMYu3rF3-UD8/edit#gid=0), because we want to be sure that we have done the correct implementation and management of the modules.
+
+# 14th November 2019 (9th Meeting)
+Today, with the doubts solved, we have been structuring our project in Maven and uploading the module and submodules to github. 
