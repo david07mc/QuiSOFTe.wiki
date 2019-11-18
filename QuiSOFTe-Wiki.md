@@ -36,3 +36,5 @@ Today we started the implementation of the second iteration, creating a new bran
 
 # 16th November 2019
 Today we started the implementation of the third iteration, creating a new branch iteration3 for it. Also, we found that we forgot to define the principal scenarios for the use cases in iteration 3, so we added it to the project in visual paradigm. After that, we completed the implementation and testing and made a pull request and merge for the third iteration. 
+# 18th November 2019
+Today we start the last iteration (Iteration 5) and we have modified all the Uses Cases beacuse we have realized that we have forgotten the "System". For the rest of thing we have done properly. 
