@@ -44,4 +44,7 @@ But we had a problem, that we create another branch named "origin/hotfix_poms" t
 When we finish this, we create the branch of Iteration 4 in which we pull the new changes and the new module of the fourth iteration. The link of the meeting will be in this [link](https://docs.google.com/document/d/1dK4rmOGxTTOHJXibuM1nwbYoT314h69mx0hgSU71zfc/edit)
 
 # 21st November 2019
-Today we have done several modifications about planification information that we didn´t reflect 
+Today we have done several modifications about planification information that we didn´t reflect previously:
+-We have modified the documentation about the Estimated Cost and the UDP planification in order to reflect more dynamically our project and more understable. This is because we haven't reflect correctly the estimated cost in the documentation. 
+-We have also to change the Quality Model, Configuration Managment documentantion because we have mixed the concepts about each of them.
+-We have to create the final Design Diagram in Visual Paradigm
