@@ -41,4 +41,7 @@ Today we started the implementation of the third iteration, creating a new branc
 Today we start the last iteration (Iteration 5) and we have modified all the Uses Cases because we have realized that we have forgotten the "System". Before starting the implementation of iteration 4, we found some errors in the pom files of the modules of iterations 1 to 3, so we created a new branch called hotfix-poms, which corrected these errors and was merged before creating the next branch iteration4, and we merge with master branch.
 After that, we realize we don't have in each iteration the test files for future use, and some packets of the source/main have errors in its names.
 But we had a problem, that we create another branch named "origin/hotfix_poms" that we don't need, and we merged to the master. We need to restore with another branch the state of before we done the incorrect branch. We delete this two branches, and finally we pull the changes to the first hotfix branch. Finally, we merge it with the master.
-When we finish this, we create the branch of Iteration 4 in which we pull the new changes and the new module of the fourth iteration.
+When we finish this, we create the branch of Iteration 4 in which we pull the new changes and the new module of the fourth iteration. The link of the meeting will be in this [link](https://docs.google.com/document/d/1dK4rmOGxTTOHJXibuM1nwbYoT314h69mx0hgSU71zfc/edit)
+
+# 21st November 2019
+Today we have done several modifications about planification information that we didn´t reflect 
