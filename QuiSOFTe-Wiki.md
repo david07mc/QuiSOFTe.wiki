@@ -47,3 +47,6 @@ When we finish this, we create the branch of Iteration 4 in which we pull the ne
 Today we have done several modifications about planification information that we didn´t reflect previously:
 -We have modified the documentation about the Estimated Cost and the UDP planification in order to reflect more dynamically our project and more understable. This is because we haven't reflect correctly the estimated cost in the documentation. 
 -We have also to change the Quality Model, Configuration Managment documentantion because we have mixed the concepts about each of them.
+
+# 25st November 2019 (10th Meeting)
+Today we have checked some things we had to correct, for example, the [planification](https://drive.google.com/open?id=1JyEDtV0cDsVbC8zo24Apao0-nEwcKZl-PIAhlGsOJcg), by adding the last iteration and the iteration 0. We also  have modified the [Assurance Quality Processes](https://drive.google.com/open?id=1ulE7ynqEg4B08gOKgONbS4cZq6sP4vYm) by extracting it from the processes documented and puttin examples more concretes. We have changed the Configuration Management documentation so it looks more appropiate. The link of the meeting is: [tenth meeting](https://docs.google.com/document/d/1s21syRYNouuRRq8s_PeLArDfsZ2D9NIoa7XO63NB-Ms/edit).
