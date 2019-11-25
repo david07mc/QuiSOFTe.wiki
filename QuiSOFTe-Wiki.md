@@ -47,4 +47,3 @@ When we finish this, we create the branch of Iteration 4 in which we pull the ne
 Today we have done several modifications about planification information that we didn´t reflect previously:
 -We have modified the documentation about the Estimated Cost and the UDP planification in order to reflect more dynamically our project and more understable. This is because we haven't reflect correctly the estimated cost in the documentation. 
 -We have also to change the Quality Model, Configuration Managment documentantion because we have mixed the concepts about each of them.
--We have to create the final Design Diagram in Visual Paradigm
