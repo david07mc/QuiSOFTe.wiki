@@ -50,3 +50,6 @@ Today we have done several modifications about planification information that we
 
 # 25st November 2019 (10th Meeting)
 Today we have checked some things we had to correct, for example, the [planification](https://drive.google.com/open?id=1JyEDtV0cDsVbC8zo24Apao0-nEwcKZl-PIAhlGsOJcg), by adding the last iteration and the iteration 0. We also  have modified the [Assurance Quality Processes](https://drive.google.com/open?id=1ulE7ynqEg4B08gOKgONbS4cZq6sP4vYm) by extracting it from the processes documented and puttin examples more concretes. We have changed the Configuration Management documentation so it looks more appropiate. The link of the meeting is: [tenth meeting](https://docs.google.com/document/d/1s21syRYNouuRRq8s_PeLArDfsZ2D9NIoa7XO63NB-Ms/edit).
+
+# 27st November 2019 (11th Meeting)
+Today
