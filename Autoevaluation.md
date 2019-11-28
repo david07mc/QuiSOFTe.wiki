@@ -1,1 +1,3 @@
-A
+In a general view we can say that it has been a very different experience in comparison with what we have done in previous lab practices from other subjects. Being honest, at the beginning, it was a bit hard because we didn't know what had to be done and how to start, but at the end it has been a rewarding experience learning through the experimentation and, above all, by checking our own mistakes and correcting them.
+
+All the members of this team have worked in a very comfortable environment and without any incidences by the time of doing the tasks. We all have worked at the same level, so we also think that everyone deserves the same mark.
